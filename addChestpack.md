@@ -6,7 +6,7 @@ Adds a chestpack to a unit. If a unit already has one, the old chestpack will be
 **1:** Backpack Classname <_STRING_>
 
 ### Return Value:
-nothing
+Nothing
 
 ### Example:
 `[player,"B_Kitbag_rgr"] call zade_boc_fnc_addChestpack;`
