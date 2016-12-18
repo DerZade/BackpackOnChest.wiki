@@ -7,7 +7,7 @@ Creates a new item and stores it in the soldier's chestpack. The item can also b
 **2:** Amount <_NUMBER_> (optional | default: 1)  
 
 ### Return Value:
-nothing
+Nothing
 
 ### Examples:
 `[player,"FirstAidKit"] call zade_boc_fnc_addItemToChestpack;`  
