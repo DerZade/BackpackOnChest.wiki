@@ -7,7 +7,7 @@ Checks if given item can be stored into soldier's chestpack.
 **2:** Amount <_NUMBER_> (optional | default: 1)
 
 ### Return Value:
-can add item? <_BOOL_>
+Can add item? <_BOOL_>
 
 ### Examples:
 `_bool = [player,"FirstAidKit",2] call zade_boc_fnc_canAddItemToChestpack;`
