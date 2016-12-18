@@ -3,10 +3,10 @@ Returns the cargo container of a unit's chestpack. Note that this is only a prop
 
 
 ### Arguments:
-**0:** Unit <_OBJECT_>   
+**0:** Unit _\<OBJECT\>_   
 
 ### Return Value:
-Cargo Container or objNull <_OBJECT_>
+Cargo Container or objNull _\<OBJECT\>_
 
 ### Examples:
 `_container = [player] call zade_boc_fnc_chestpackContainer;`
