@@ -2,7 +2,7 @@
 Removes all items (includes weapons and magazines) from a unit's chestpack.
 
 ### Arguments:
-**0:** Unit <_OBJECT_>   
+**0:** Unit _\<OBJECT\>_   
 
 ### Return Value:
 Nothing
