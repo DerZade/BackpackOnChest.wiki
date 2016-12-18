@@ -7,7 +7,7 @@ Creates new magazine and stores it in  the soldier's chestpack. Only magazines a
 **2:** Ammo Count <_NUMBER_> 
 
 ### Return Value:
-nothing
+Nothing
 
 ### Examples:
 `[player,"30Rnd_556x45_Stanag",25] call zade_boc_fnc_addMagToChestpack;`
