@@ -2,8 +2,8 @@
 Adds a chestpack to a unit. If a unit already has one, the old chestpack will be ignored and will be deleted completely.
 
 ### Arguments:
-**0:** Unit <_OBJECT_>   
-**1:** Backpack Classname <_STRING_>
+**0:** Unit _\<OBJECT\>_   
+**1:** Backpack Classname _\<STRING\>_
 
 ### Return Value:
 Nothing
