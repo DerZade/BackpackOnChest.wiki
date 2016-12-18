@@ -28,6 +28,6 @@ This would add a normal magazine holding 20 rounds and a tracer magazine holding
 ### Additional Code: 
 This can be useful if you want to add a texture to the chestpack etc.
 
-_this referes to the chestpack container (see zade_boc_fnc_chestpackContainer for more details)
+_this referes to the chestpack container (see [zade_boc_fnc_chestpackContainer](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_chestpackContainer) for more details)
 
 Example: `_this setObjectTextureGlobal [0, "#(rgb,8,8,3)color(0,0,1,1)"];`
