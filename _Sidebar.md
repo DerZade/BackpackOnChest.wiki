@@ -1,0 +1,12 @@
+addChestpack  
+addItemToChestpack  
+addMagToChestpack  
+canAddItemToChestpack  
+chestpack  
+chestpackContainer  
+chestpackItems  
+chestpackMagazines  
+clearAllItemsFromChestpack  
+loadChestpack  
+removeChestpack  
+removeItemFromChestpack  
