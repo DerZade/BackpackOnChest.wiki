@@ -3,7 +3,6 @@ Adds a chestpack to a unit. If a unit already has one, the old chestpack will be
 
 ### Arguments:
 **0:** unit **<**OBJECT**>**
-
 **1:** backpack classname **<**STRING**>**
 
 ### Return Value:
