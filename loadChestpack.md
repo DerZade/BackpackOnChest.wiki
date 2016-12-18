@@ -2,10 +2,10 @@
 Returns current sum of mass from items stored in a chestpack.
 
 ### Arguments:
-**0:** Unit <_OBJECT_>   
+**0:** Unit _\<OBJECT\>_   
 
 ### Return Value:
-Mass <_NUMBER_>
+Mass _\<NUMBER\>_
 
 ### Examples:
 `_load = [player] call zade_boc_fnc_loadChestpack;`
