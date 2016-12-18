@@ -1,5 +1,3 @@
-Author: DerZade
-
 ### Description:
 Adds a chestpack to a unit. If a unit already has one, the old chestpack will be ignored and will be deleted completely.
 
