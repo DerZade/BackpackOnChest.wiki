@@ -2,9 +2,9 @@
 Creates a new item and stores it in the soldier's chestpack. The item can also be a weapon or a magazine. The item(s) won't be added, if adding them would cause an overflow of the backpack.
 
 ### Arguments:
-**0:** Unit <_OBJECT_>   
-**1:** Item/Magazine/Weapon Classname <_STRING_>   
-**2:** Amount <_NUMBER_> (optional | default: 1)  
+**0:** Unit _\<OBJECT\>_  
+**1:** Item/Magazine/Weapon Classname _\<STRING\>_   
+**2:** Amount _\<NUMBER\>_ (optional | default: 1)  
 
 ### Return Value:
 Nothing
