@@ -1,3 +1,4 @@
+####Functions:
 **[addChestpack](https://github.com/DerZade/zade_boc/wiki/addChestpack)**  
 **[addItemToChestpack](https://github.com/DerZade/zade_boc/wiki/addItemToChestpack)**  
 **[addMagToChestpack](https://github.com/DerZade/zade_boc/wiki/addMagToChestpack)**  
@@ -10,3 +11,9 @@
 **[loadChestpack](https://github.com/DerZade/zade_boc/wiki/loadChestpack)**  
 **[removeChestpack](https://github.com/DerZade/zade_boc/wiki/removeChestpack)**  
 **[removeItemFromChestpack](https://github.com/DerZade/zade_boc/wiki/removeItemFromChestpack)**  
+
+***
+####Modules:
+**[Add Chestpack](https://github.com/DerZade/zade_boc/wiki/Add-Chestpack)**  
+**[Backpack On Chest](https://github.com/DerZade/zade_boc/wiki/Backpack-On-Chest)**  
+**[Prohibit Backpack On Chest](https://github.com/DerZade/zade_boc/wiki/Prohibit-Backpack-On-Chest)**  
