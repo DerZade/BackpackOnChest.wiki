@@ -14,6 +14,6 @@
 
 ***
 ####Modules:
-**[Add Chestpack](https://github.com/DerZade/BackpackOnChest/wiki/Add-Chestpack)**  
-**[Backpack On Chest](https://github.com/DerZade/BackpackOnChest/wiki/Backpack-On-Chest)**  
-**[Prohibit Backpack On Chest](https://github.com/DerZade/BackpackOnChest/wiki/Prohibit-Backpack-On-Chest)**  
+* [Add Chestpack](https://github.com/DerZade/BackpackOnChest/wiki/Add-Chestpack)  
+* [Backpack On Chest](https://github.com/DerZade/BackpackOnChest/wiki/Backpack-On-Chest)  
+* [Prohibit Backpack On Chest](https://github.com/DerZade/BackpackOnChest/wiki/Prohibit-Backpack-On-Chest)  
