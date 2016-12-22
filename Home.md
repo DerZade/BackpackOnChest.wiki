@@ -12,7 +12,6 @@
 **[removeChestpack](https://github.com/DerZade/zade_boc/wiki/zade_boc_fnc_removeChestpack)**  
 **[removeItemFromChestpack](https://github.com/DerZade/zade_boc/wiki/zade_boc_fnc_removeItemFromChestpack)**  
 
-***
 ###Modules:
 **[Add Chestpack](https://github.com/DerZade/zade_boc/wiki/Add-Chestpack)**  
 **[Backpack On Chest](https://github.com/DerZade/zade_boc/wiki/Backpack-On-Chest)**  
