@@ -2,7 +2,7 @@
 
 Adds a chestpack to all synchronized units. 
 
-## Arguments:
+## Properties:
 ### Chestpack classname: 
 Just the classname without quotation marks.
 
