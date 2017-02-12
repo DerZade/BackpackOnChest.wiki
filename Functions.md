@@ -14,7 +14,7 @@ Checks if given item can be stored into soldier's chestpack.
 Returns the classname of a unit's chestpack.
 
 + **[zade_boc_fnc_chestpackContainer](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_chestpackContainer)**  
-Returns the cargo container of a unit's chestpack. Note that this is only a prop and does not contain any items. Items which were added with vanilla commands like 'addWeaponCargo' etc. will be ignored. You have to use the provided functions instead.
+Returns the cargo container of a unit's chestpack. Note that this is only a prop and does not contain any items. Items which were added with vanilla commands like 'addWeaponCargo' etc. will be ignored. You have to use the provided [functions](https://github.com/DerZade/BackpackOnChest/wiki/Functions) instead.  
 
 + **[zade_boc_fnc_chestpackItems](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_chestpackItems)**  
 Returns array with all items (of any kind, even weapons) in chestpack of the given unit.
