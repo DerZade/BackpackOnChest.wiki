@@ -1,14 +1,14 @@
 ## Description:
 Puts the backpack of synchronized units on their chest and adds an additional backpack.
 ## Properties:
-### Backpack classname: 
+#### Backpack classname: 
 Backpack, which should be added, after the current backpack was moved the the chest.
 
 Just the classname without quotation marks.
 
 Example: `B_Parachute`
 
-### Delay: 
+#### Delay: 
 To make sure that any script, which modifies the units backpack is executed, before the backpack is put on the chest.
 
 Time in seconds.
