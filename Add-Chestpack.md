@@ -23,7 +23,7 @@ Use this line just for adding partially full magazines. I recommend using ‘Che
 Multiple magazines have to be separated by comma. A single magazines is an array, which consists of the classname (with quotation marks) and the amount.
 
 Example: `["30Rnd_65x39_caseless_mag",20], ["30Rnd_65x39_caseless_mag_Tracer",10]`   
-This would add a normal magazine holding 20 rounds and a tracer magazine holding 10 rounds.
+This would add a normal 6.5 magazine holding 20 rounds and a 6.5 tracer magazine holding 10 rounds.
 
 ### Additional Code: 
 This can be useful if you want to add a texture to the chestpack etc.
