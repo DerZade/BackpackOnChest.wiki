@@ -1,5 +1,5 @@
 ### Description:
-Lets given unit perform the 'onBack' action.
+Lets given unit perform the 'swap' action.
 
 ### Arguments:
 **0:** Unit _\<OBJECT\>_   
