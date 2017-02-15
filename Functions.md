@@ -1,9 +1,9 @@
-+ **[fn_actionOnBack](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_actionOnBack)**  
++ **[zade_boc_fnc_actionOnBack](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_actionOnBack)**  
 Lets given unit perform the 'onBack' action.  
 
-+ **[fn_actionOnChest](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_actionOnChest)**  
++ **[zade_boc_fnc_actionOnChest](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_actionOnChest)**  
 Lets given unit perform the 'onChest' action.  
-+ **[fn_actionSwap](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_actionSwap)**  
++ **[zade_boc_fnc_actionSwap](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_actionSwap)**  
 Lets given unit perform the 'swap' action.  
 
 + **[zade_boc_fnc_addChestpack](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_addChestpack)**  
