@@ -33,4 +33,4 @@ _this referes to the chestpack container (see [zade_boc_fnc_chestpackContainer](
 Example: `_this setObjectTextureGlobal [0, "#(rgb,8,8,3)color(0,0,1,1)"];`  
 
 ## Synchronizing with triggers:
-You can synchronize this modules with any amount of triggers. In this case the module will be activated only after all trigger conditions are met.
+You can synchronize this module with any amount of triggers. In this case the module will be activated only after all trigger conditions are met.
