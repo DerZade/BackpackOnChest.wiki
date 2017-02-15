@@ -14,5 +14,8 @@ To make sure that any script, which modifies the units backpack is executed, bef
 Time in seconds.
 
 Example: `3`   	 
-The backpack would be moved to the chest after a delay of 3 seconds.
+The backpack would be moved to the chest after a delay of 3 seconds.  
+
+## Synchronizing with triggers:
+You can synchronize this module with any amount of triggers. In this case the module will be activated only after all trigger conditions are met.
 
