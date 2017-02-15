@@ -1,4 +1,7 @@
 ####[Functions:](https://github.com/DerZade/BackpackOnChest/wiki/Functions)
+* [fn_actionOnBack](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_actionOnBack)  
+* [fn_actionOnChest](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_actionOnChest)  
+* [fn_actionSwap](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_actionSwap)  
 * [fn_addChestpack](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_addChestpack)  
 * [fn_addItemToChestpack](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_addItemToChestpack)  
 * [fn_addMagToChestpack](https://github.com/DerZade/BackpackOnChest/wiki/zade_boc_fnc_addMagToChestpack)  
