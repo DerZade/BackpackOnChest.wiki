@@ -1,5 +1,5 @@
 ### Description:
-Lets given unit perform the 'swap' action.
+Lets given unit perform the 'swap' action. As if the unit would click the 'swap'-Action in the ACE Self-Interaction Menu.
 
 ### Arguments:
 **0:** Unit _\<OBJECT\>_   
