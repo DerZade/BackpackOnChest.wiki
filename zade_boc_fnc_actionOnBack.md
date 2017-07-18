@@ -1,5 +1,5 @@
 ### Description:
-Lets given unit perform the 'onBack' action.
+Lets given unit perform the 'onBack' action. As if the unit would click the 'onBack'-Action in the ACE Self-Interaction Menu.
 
 ### Arguments:
 **0:** Unit _\<OBJECT\>_   
